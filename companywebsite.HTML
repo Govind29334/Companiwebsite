@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Homepage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #005bbb;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin: 10px 0;
+    }
+
+    .btn-primary {
+      background-color: #f9c20b;
+      color: black;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .services, .news {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      max-width: 300px;
+      background-color: #f9f9f9;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.05);
+    }
+
+    footer {
+      background: #222;
+      color: #ddd;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 10px 0;
+    }
+
+    a {
+      color: #f9c20b;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .services, .news {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Hero Section -->
+  <header>
+    <h1>Welcome to Our Company</h1>
+    <p>Empowering industries with cutting-edge solutions</p>
+    <button class="btn-primary" onclick="exploreServices()">Explore Our Services</button>
+  </header>
+
+  <!-- Services Section -->
+  <section class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Consulting</h3>
+        <p>Strategic business consulting to grow your company and increase efficiency.</p>
+      </div>
+      <div class="card">
+        <h3>Development</h3>
+        <p>Custom software and app development tailored to your business needs.</p>
+      </div>
+      <div class="card">
+        <h3>Support</h3>
+        <p>24/7 support services to keep your operations running smoothly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- News Section -->
+  <section class="section" style="background-color: #f0f4f8;">
+    <h2>Latest News</h2>
+    <div class="news">
+      <div class="card">
+        <h4>July 5, 2025</h4>
+        <p>We launched a new AI-driven platform to streamline logistics.</p>
+        <a href="#">Read More</a>
+      </div>
+      <div class="card">
+        <h4>June 20, 2025</h4>
+        <p>Our team attended the Global Tech Conference 2025 in Delhi.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer>
+    <p>Contact Us: <a href="mailto:info@company.com">info@company.com</a></p>
+    <p>Call: +91-9876543210 | Location: Delhi, India</p>
+    <p>Follow us on 
+      <a href="#">LinkedIn</a> | 
+      <a href="#">Twitter</a> | 
+      <a href="#">Instagram</a>
+    </p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function exploreServices() {
+      alert("Redirecting to Services Page...");
+      // In real app: window.location.href = "/services.html";
+    }
+  </script>
+</body>
+</html>
